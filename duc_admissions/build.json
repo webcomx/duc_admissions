@@ -1,0 +1,8 @@
+{
+  "js/duc_admissions.min.js": [
+    "public/js/admission_application_client.js"
+  ],
+  "css/duc_admissions.min.css": [
+    "public/css/duc_admissions.css"
+  ]
+}

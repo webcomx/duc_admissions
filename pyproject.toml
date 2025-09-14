@@ -1,0 +1,8 @@
+[project]
+name = "duc_admissions"
+version = "0.0.9"
+description = "DUC Admissions"
+readme = "README.md"
+requires-python = ">=3.10"
+[tool.setuptools.packages.find]
+where = ["."]

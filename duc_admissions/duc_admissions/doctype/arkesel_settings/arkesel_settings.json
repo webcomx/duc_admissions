@@ -1,0 +1,26 @@
+{
+  "doctype": "DocType",
+  "name": "Arkesel Settings",
+  "module": "DUC Admissions",
+  "is_single": 1,
+  "custom": 0,
+  "fields": [
+    {
+      "fieldname": "enabled",
+      "label": "Enable",
+      "fieldtype": "Check",
+      "default": "0"
+    },
+    {
+      "fieldname": "api_key",
+      "label": "API Key",
+      "fieldtype": "Password"
+    },
+    {
+      "fieldname": "sender_id",
+      "label": "Sender ID",
+      "fieldtype": "Data",
+      "description": "Approved Arkesel Sender ID"
+    }
+  ]
+}

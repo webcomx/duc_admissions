@@ -1,0 +1,350 @@
+{
+  "doctype": "DocType",
+  "name": "Admission Application",
+  "module": "DUC Admissions",
+  "custom": 1,
+  "is_submittable": 0,
+  "autoname": "DUC-APP-.#####",
+  "title_field": "application_id",
+  "fields": [
+    {
+      "fieldname": "application_id",
+      "label": "Application ID",
+      "fieldtype": "Data",
+      "read_only": 1
+    },
+    {
+      "fieldname": "full_name",
+      "label": "Full Name *",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "dob",
+      "label": "Date of Birth *",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "age",
+      "label": "Age *",
+      "fieldtype": "Float",
+      "reqd": 1
+    },
+    {
+      "fieldname": "birth_place",
+      "label": "Place of Birth (Country) *",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "nationality",
+      "label": "Nationality *",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "passport_number",
+      "label": "Passport Number (if International) *",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "emergency_contact",
+      "label": "Emergency Contact (Name / Phone) *",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "telephone",
+      "label": "Telephone *",
+      "fieldtype": "Data",
+      "options": "Phone",
+      "reqd": 1
+    },
+    {
+      "fieldname": "email",
+      "label": "E-mail *",
+      "fieldtype": "Data",
+      "options": "Email",
+      "reqd": 1
+    },
+    {
+      "fieldname": "hostel_required",
+      "label": "Hostel Required",
+      "fieldtype": "Select",
+      "options": "Hostel Required",
+      "reqd": 1
+    },
+    {
+      "fieldname": "hostel_required_2",
+      "label": "Hostel Required",
+      "fieldtype": "Select",
+      "options": "Hostel Required",
+      "reqd": 1
+    },
+    {
+      "fieldname": "has_disability",
+      "label": "Has Disability",
+      "fieldtype": "Select",
+      "options": "Has Disability",
+      "reqd": 1
+    },
+    {
+      "fieldname": "has_disability_2",
+      "label": "Has Disability",
+      "fieldtype": "Select",
+      "options": "Has Disability",
+      "reqd": 1
+    },
+    {
+      "fieldname": "institutions_0_name",
+      "label": "e.g., Accra High School",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "institutions_0_qualification",
+      "label": "e.g., WASSCE / Diploma / HND",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "institutions_0_date",
+      "label": "DD/MM/YY",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "entry_wassce",
+      "label": "Entry Wassce",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "entry_sssce",
+      "label": "Entry Sssce",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "entry_ib",
+      "label": "Entry Ib",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "entry_transfer",
+      "label": "Entry Transfer",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "entry_other",
+      "label": "Entry Other",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "other_entry_detail",
+      "label": "If \u201cOther\u201d, please specify",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "mother_tongue",
+      "label": "Mother Tongue",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "other_languages",
+      "label": "Other Languages",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "employment_0_company",
+      "label": "e.g., ABC Ltd",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "employment_0_duration",
+      "label": "e.g., Jan 2020 \u2013 Dec 2022",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "employment_0_file",
+      "label": "Employment[0][File]",
+      "fieldtype": "Attach"
+    },
+    {
+      "fieldname": "ghana_card_front",
+      "label": "Ghana Card (Front) *",
+      "fieldtype": "Attach",
+      "reqd": 1
+    },
+    {
+      "fieldname": "ghana_card_back",
+      "label": "Ghana Card (Back) *",
+      "fieldtype": "Attach",
+      "reqd": 1
+    },
+    {
+      "fieldname": "official_transcript",
+      "label": "Official Transcript (PDF or Image)",
+      "fieldtype": "Attach"
+    },
+    {
+      "fieldname": "passport_picture",
+      "label": "Passport Picture (Image) *",
+      "fieldtype": "Attach",
+      "reqd": 1
+    },
+    {
+      "fieldname": "other_academic_records",
+      "label": "Other Academic Records (PDFs or Images)",
+      "fieldtype": "Attach"
+    },
+    {
+      "fieldname": "institutions_idx_name",
+      "label": "e.g., Accra High School",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "institutions_idx_qualification",
+      "label": "e.g., WASSCE",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "institutions_idx_date",
+      "label": "DD/MM/YY",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "employment_idx_company",
+      "label": "e.g., ABC Ltd",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "employment_idx_duration",
+      "label": "e.g., Jan 2020 \u2013 Dec 2022",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "employment_idx_file",
+      "label": "Employment[${Idx}][File]",
+      "fieldtype": "Attach"
+    },
+    {
+      "fieldname": "mailing_address",
+      "label": "Applicant\u2019s Mailing Address *",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    },
+    {
+      "fieldname": "disability_details",
+      "label": "If Yes, please explain",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "gender",
+      "label": "Gender *",
+      "fieldtype": "Select",
+      "options": "-- Select --\nMale\nFemale\nOther / Prefer not to say",
+      "reqd": 1
+    },
+    {
+      "fieldname": "marital_status",
+      "label": "Marital Status *",
+      "fieldtype": "Select",
+      "options": "-- Select --\nSingle\nMarried\nDivorced\nWidowed",
+      "reqd": 1
+    },
+    {
+      "fieldname": "prog_eng",
+      "label": "Department of Information Communication & Technology",
+      "fieldtype": "Select",
+      "options": "-- Select Programme --\nBsc Information Communication Technology\nBsc Cybersecurity and Digital Forensics\nBsc Computer Science"
+    },
+    {
+      "fieldname": "prog_eng_mode",
+      "label": "Mode",
+      "fieldtype": "Select",
+      "options": "-- Select --\nRegular (4yrs)\nTop-up"
+    },
+    {
+      "fieldname": "prog_focis",
+      "label": "Department of business studies",
+      "fieldtype": "Select",
+      "options": "-- Select Programme --\nBSc Marketing\nBSc Human Resource Management\nBSc Banking and Finance\nBSc Accounting"
+    },
+    {
+      "fieldname": "prog_focis_mode",
+      "label": "Mode",
+      "fieldtype": "Select",
+      "options": "-- Select --\nRegular (4yrs)\nTop-up"
+    },
+    {
+      "fieldname": "prog_business",
+      "label": "Department of Nursing and Midwifery",
+      "fieldtype": "Select",
+      "options": "Bsc Nursing\nBSc Midwifery"
+    },
+    {
+      "fieldname": "prog_business_mode",
+      "label": "Mode",
+      "fieldtype": "Select",
+      "options": "-- Select --\nRegular (4yrs)\nTop-up"
+    },
+    {
+      "fieldname": "pref1",
+      "label": "1st Preference",
+      "fieldtype": "Select",
+      "options": "-- Select --\nBsc Nursing\nBSc Midwifery\nBSc Marketing\nBsc Information Communication Technology\nBSc  Human Resource Management\nBSc Rick Management and Insurance\nBsc Cybersecurity and Digital Forensics\nBSc Banking and Finance\nBsc Computer Science\nBSc Accounting"
+    },
+    {
+      "fieldname": "pref2",
+      "label": "2nd Preference",
+      "fieldtype": "Select",
+      "options": "-- Select --\nBsc Nursing\nBSc Midwifery\nBSc Marketing\nBsc Information Communication Technology\nBSc  Human Resource Management\nBSc Rick Management and Insurance\nBsc Cybersecurity and Digital Forensics\nBSc Banking and Finance\nBsc Computer Science\nBSc Accounting"
+    },
+    {
+      "fieldname": "pref3",
+      "label": "3rd Preference",
+      "fieldtype": "Select",
+      "options": "-- Select --\nBsc Nursing\nBSc Midwifery\nBSc Marketing\nBsc Information Communication Technology\nBSc  Human Resource Management\nBSc Rick Management and Insurance\nBsc Cybersecurity and Digital Forensics\nBSc Banking and Finance\nBsc Computer Science\nBSc Accounting"
+    },
+    {
+      "fieldname": "preferred_session",
+      "label": "Preferred Session",
+      "fieldtype": "Select",
+      "options": "-- Select --\nMorning\nEvening\nWeekend"
+    },
+    {
+      "fieldname": "preferred_campus",
+      "label": "Preferred Campus",
+      "fieldtype": "Select",
+      "options": "-- Select --\nDelexes (Dawhenya)"
+    },
+    {
+      "fieldname": "intake_option",
+      "label": "Intake",
+      "fieldtype": "Select",
+      "options": "-- Select --\nJanuary\nMay\nSeptember"
+    },
+    {
+      "fieldname": "english_level",
+      "label": "English Proficiency",
+      "fieldtype": "Select",
+      "options": "Beginner\nIntermediate\nAdvanced"
+    },
+    {
+      "fieldname": "application_fee_amount",
+      "label": "Application Fee",
+      "fieldtype": "Currency",
+      "default": "250"
+    },
+    {
+      "fieldname": "application_fee_account",
+      "label": "Application Fee Account",
+      "fieldtype": "Link",
+      "options": "Account"
+    }
+  ]
+}

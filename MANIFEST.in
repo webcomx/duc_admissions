@@ -1,0 +1,3 @@
+recursive-include duc_admissions *.json *.js *.py
+recursive-include duc_admissions/public *
+recursive-include duc_admissions/fixtures *.json
